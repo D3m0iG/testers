@@ -14,11 +14,9 @@ title: Test our apps / Testa as nossas apps
 
 ### 2. Accept the test and install each app
 
-| App | What it does | Android | |
-|---|---|---|---|
-| **Swipory** | Clean your photo gallery with a swipe | 11 or later | **[Test Swipory](https://play.google.com/apps/testing/com.d3m0ig.swipory)** |
-| **Toolvana** | 190+ everyday tools in one app | 8 or later | **[Test Toolvana](https://play.google.com/apps/testing/com.d3m0ig.toolvana)** |
-| **Stepyssey** | Your real steps move a traveller across the world | 8 or later | **[Test Stepyssey](https://play.google.com/apps/testing/com.d3m0ig.stepyssey)** |
+- **[Test Swipory](https://play.google.com/apps/testing/com.d3m0ig.swipory)** — clean your photo gallery with a swipe. Android 11 or later.
+- **[Test Toolvana](https://play.google.com/apps/testing/com.d3m0ig.toolvana)** — 190+ everyday tools in one app. Android 8 or later.
+- **[Test Stepyssey](https://play.google.com/apps/testing/com.d3m0ig.stepyssey)** — your real steps move a traveller across the world. Android 8 or later.
 
 In each link, tap *Become a tester*, then *Install*. Please keep each app **installed for 14 days** and use it a bit when you can.
 
@@ -36,11 +34,9 @@ The *Install* button can take up to a few hours to appear after you accept the t
 
 ### 2. Aceita o teste e instala cada app
 
-| App | O que faz | Android | |
-|---|---|---|---|
-| **Swipory** | Limpa a galeria de fotos com um gesto | 11 ou superior | **[Testar a Swipory](https://play.google.com/apps/testing/com.d3m0ig.swipory)** |
-| **Toolvana** | Mais de 190 ferramentas numa só app | 8 ou superior | **[Testar a Toolvana](https://play.google.com/apps/testing/com.d3m0ig.toolvana)** |
-| **Stepyssey** | Os teus passos reais levam um viajante pelo mundo | 8 ou superior | **[Testar a Stepyssey](https://play.google.com/apps/testing/com.d3m0ig.stepyssey)** |
+- **[Testar a Swipory](https://play.google.com/apps/testing/com.d3m0ig.swipory)** — limpa a galeria de fotos com um gesto. Android 11 ou superior.
+- **[Testar a Toolvana](https://play.google.com/apps/testing/com.d3m0ig.toolvana)** — mais de 190 ferramentas numa só app. Android 8 ou superior.
+- **[Testar a Stepyssey](https://play.google.com/apps/testing/com.d3m0ig.stepyssey)** — os teus passos reais levam um viajante pelo mundo. Android 8 ou superior.
 
 Em cada link, toca em *Tornar-se testador* e depois em *Instalar*. Mantém cada app **instalada durante 14 dias** e usa-a um pouco quando puderes.
 
